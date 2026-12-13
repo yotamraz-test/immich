@@ -1,3 +1,4 @@
+import '../../../../app.css';
 import { Button } from '#lib/components/ui/button/index.ts';
 import { textSnippet } from '#lib/components/ui/test-utils.ts';
 import { mdiPlus } from '@mdi/js';

@@ -1,6 +1,5 @@
 import { textSnippet } from '#lib/components/ui/test-utils.ts';
 import { Text } from '#lib/components/ui/text/index.ts';
-import { page } from 'vitest/browser';
 import { render } from 'vitest-browser-svelte';
 
 describe('Text', () => {
@@ -16,15 +15,20 @@ describe('Text', () => {
   });
 
   it('applies size, weight and color variants', async () => {
-    await render(Text, { size: 'small', fontWeight: 'medium', color: 'muted', children: textSnippet('Hello') });
-    const text = page.getByText('Hello');
-    await expect.element(text).toHaveClass('text-sm');
-    await expect.element(text).toHaveClass('font-medium');
-    await expect.element(text).toHaveClass('text-muted-foreground');
+    const { container } = await render(Text, {
+      size: 'small',
+      fontWeight: 'medium',
+      color: 'muted',
+      children: textSnippet('Hello'),
+    });
+    const text = container.querySelector('p')!;
+    expect(text.classList.contains('text-sm')).toBe(true);
+    expect(text.classList.contains('font-medium')).toBe(true);
+    expect(text.classList.contains('text-muted-foreground')).toBe(true);
   });
 
   it('merges custom classes', async () => {
-    await render(Text, { class: 'custom-class', children: textSnippet('Hello') });
-    await expect.element(page.getByText('Hello')).toHaveClass('custom-class');
+    const { container } = await render(Text, { class: 'custom-class', children: textSnippet('Hello') });
+    expect(container.querySelector('p')?.classList.contains('custom-class')).toBe(true);
   });
 });
