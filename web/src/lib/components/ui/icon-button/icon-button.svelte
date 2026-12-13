@@ -6,7 +6,7 @@
     type ButtonShape,
     type ButtonSize,
     type ButtonVariant,
-  } from '#lib/components/ui/button/button.svelte';
+  } from '#lib/components/ui/button/variants.ts';
   import Icon from '#lib/components/ui/icon/icon.svelte';
   import LoadingSpinner from '#lib/components/ui/loading-spinner/loading-spinner.svelte';
   import { cn } from '#lib/utils/cn.ts';

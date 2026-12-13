@@ -1,9 +1,9 @@
+export { default as Button } from '#lib/components/ui/button/button.svelte';
 export {
   buttonIconSizes,
   buttonVariants,
-  default as Button,
   type ButtonColor,
   type ButtonShape,
   type ButtonSize,
   type ButtonVariant,
-} from '#lib/components/ui/button/button.svelte';
+} from '#lib/components/ui/button/variants.ts';
