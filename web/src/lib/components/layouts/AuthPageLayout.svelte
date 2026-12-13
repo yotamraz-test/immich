@@ -1,5 +1,8 @@
 <script lang="ts">
-  import { Card, CardBody, CardHeader, Heading, Logo, VStack, immichLogo } from '@immich/ui';
+  import { Card, CardBody, CardHeader } from '#lib/components/ui/card/index.ts';
+  import { Heading } from '#lib/components/ui/heading/index.ts';
+  import { immichLogo, Logo } from '#lib/components/ui/logo/index.ts';
+  import { VStack } from '#lib/components/ui/stack/index.ts';
   import type { Snippet } from 'svelte';
 
   interface Props {
@@ -26,7 +29,7 @@
     </div>
   {/if}
 
-  <Card color="secondary" class="m-2 w-full max-w-xl border">
+  <Card color="secondary" class="m-2 w-full max-w-xl border border-border">
     {#if withHeader}
       <CardHeader class="mt-6">
         <VStack>
