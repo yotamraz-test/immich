@@ -18,9 +18,9 @@ export const buttonVariants = tv({
     size: {
       tiny: 'h-6 gap-1 px-2 text-xs',
       small: 'h-8 gap-1.5 px-3 text-sm',
-      medium: 'h-10 gap-2 px-4 text-sm',
-      large: 'h-12 gap-2 px-6 text-base',
-      giant: 'h-14 gap-3 px-8 text-lg',
+      medium: 'h-10 gap-2 px-4 text-base',
+      large: 'h-12 gap-1.5 px-6 text-lg',
+      giant: 'h-14 gap-3 px-8 text-xl',
     },
     shape: {
       rectangle: 'rounded-lg',

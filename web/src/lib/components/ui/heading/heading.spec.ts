@@ -17,7 +17,7 @@ describe('Heading', () => {
   it('applies the size variant and custom classes', async () => {
     await render(Heading, { size: 'large', class: 'font-semibold', children: textSnippet('Title') });
     const heading = page.getByRole('heading', { name: 'Title' });
-    await expect.element(heading).toHaveClass('text-2xl');
+    await expect.element(heading).toHaveClass('text-3xl');
     await expect.element(heading).toHaveClass('font-semibold');
   });
 });

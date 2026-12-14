@@ -31,7 +31,7 @@
 
   <Card color="secondary" class="m-2 w-full max-w-xl border border-border">
     {#if withHeader}
-      <CardHeader class="mt-6">
+      <CardHeader class="mt-6 pb-0">
         <VStack>
           <Logo variant="icon" size="giant" />
           <Heading size="large" class="font-semibold" color="primary" tag="h1">{title}</Heading>

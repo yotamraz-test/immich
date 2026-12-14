@@ -4,7 +4,7 @@ export type Size = 'tiny' | 'small' | 'medium' | 'large' | 'giant';
 
 export const colorVariables: Record<Color, string> = {
   primary: '[--c:var(--primary)] [--c-fg:var(--primary-foreground)]',
-  secondary: '[--c:var(--secondary-foreground)] [--c-fg:var(--secondary-foreground)] [--c-bg:var(--secondary)]',
+  secondary: '[--c:var(--color-dark)] [--c-fg:var(--color-light)]',
   success: '[--c:var(--success)] [--c-fg:var(--success-foreground)]',
   danger: '[--c:var(--destructive)] [--c-fg:var(--destructive-foreground)]',
   warning: '[--c:var(--warning)] [--c-fg:var(--warning-foreground)]',

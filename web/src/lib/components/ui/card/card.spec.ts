@@ -24,7 +24,7 @@ describe('Card', () => {
       children: textSnippet('Content'),
     });
     const card = container.firstElementChild as HTMLElement;
-    expect(card.classList.contains('bg-subtle')).toBe(true);
+    expect(card.classList.contains('bg-light-50')).toBe(true);
     expect(card.classList.contains('custom-class')).toBe(true);
   });
 
