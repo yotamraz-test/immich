@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { cardParts } from '#lib/components/ui/card/variants.ts';
   import { cn } from '#lib/utils/cn.ts';
   import type { Snippet } from 'svelte';
   import type { HTMLAttributes } from 'svelte/elements';
@@ -11,6 +12,6 @@
   let { tag = 'h3', class: className, children, ...rest }: Props = $props();
 </script>
 
-<svelte:element this={tag} class={cn('text-lg leading-none font-semibold', className)} {...rest}>
+<svelte:element this={tag} class={cn(cardParts.title(), className)} {...rest}>
   {@render children?.()}
 </svelte:element>

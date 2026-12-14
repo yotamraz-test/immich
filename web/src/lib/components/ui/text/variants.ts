@@ -12,6 +12,7 @@ export const textVariants = tv({
       tiny: 'text-xs',
       small: 'text-sm',
       base: 'text-base',
+      // alias of base, kept for API parity
       medium: 'text-base',
       large: 'text-lg',
       giant: 'text-xl',

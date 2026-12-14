@@ -1,13 +1,14 @@
+import { textColors, type TextColor } from '#lib/components/ui/color.ts';
 import { tv } from 'tailwind-variants';
 
-export type LinkColor = 'primary' | 'secondary' | 'default';
+export type LinkColor = Extract<TextColor, 'primary' | 'secondary'> | 'default';
 
 export const linkVariants = tv({
   base: 'underline-offset-2 hover:underline focus-visible:underline focus-visible:outline-none',
   variants: {
     color: {
-      primary: 'text-(color:--primary)',
-      secondary: 'text-(color:--secondary-foreground)',
+      primary: textColors.primary,
+      secondary: textColors.secondary,
       default: 'text-inherit',
     },
     underline: {

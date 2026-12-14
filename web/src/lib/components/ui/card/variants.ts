@@ -12,3 +12,15 @@ export const cardVariants = tv({
   },
   defaultVariants: { color: 'primary' },
 });
+
+export const cardPartVariants = tv({
+  slots: {
+    header: 'flex flex-col gap-1.5 p-4',
+    body: 'flex-1 p-4',
+    footer: 'flex items-center p-4 pt-0',
+    title: 'text-lg leading-none font-semibold',
+    description: 'text-sm text-muted-foreground',
+  },
+});
+
+export const cardParts = cardPartVariants();

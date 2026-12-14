@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { cardParts } from '#lib/components/ui/card/variants.ts';
   import { cn } from '#lib/utils/cn.ts';
   import type { Snippet } from 'svelte';
   import type { HTMLAttributes } from 'svelte/elements';
@@ -10,6 +11,6 @@
   let { class: className, children, ...rest }: Props = $props();
 </script>
 
-<div class={cn('flex flex-col gap-1.5 p-4', className)} {...rest}>
+<div class={cn(cardParts.header(), className)} {...rest}>
   {@render children?.()}
 </div>
