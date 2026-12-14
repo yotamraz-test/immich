@@ -1,6 +1,6 @@
 import { Logo } from '#lib/components/ui/logo/index.ts';
-import { page } from 'vitest/browser';
 import { render } from 'vitest-browser-svelte';
+import { page } from 'vitest/browser';
 
 describe('Logo', () => {
   it('renders the logo image', async () => {

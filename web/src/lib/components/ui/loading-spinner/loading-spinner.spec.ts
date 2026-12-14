@@ -1,6 +1,6 @@
 import { LoadingSpinner } from '#lib/components/ui/loading-spinner/index.ts';
-import { page } from 'vitest/browser';
 import { render } from 'vitest-browser-svelte';
+import { page } from 'vitest/browser';
 
 describe('LoadingSpinner', () => {
   it('exposes a status role', async () => {

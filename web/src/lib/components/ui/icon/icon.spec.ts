@@ -1,7 +1,7 @@
 import { Icon } from '#lib/components/ui/icon/index.ts';
 import { mdiHeart } from '@mdi/js';
-import { page } from 'vitest/browser';
 import { render } from 'vitest-browser-svelte';
+import { page } from 'vitest/browser';
 
 describe('Icon', () => {
   it('draws the given path', async () => {

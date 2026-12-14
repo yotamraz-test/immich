@@ -1,7 +1,7 @@
 <script lang="ts">
   import { Card, CardBody, CardHeader } from '#lib/components/ui/card/index.ts';
   import { Heading } from '#lib/components/ui/heading/index.ts';
-  import { immichLogo, Logo } from '#lib/components/ui/logo/index.ts';
+  import { Logo, immichLogo } from '#lib/components/ui/logo/index.ts';
   import { VStack } from '#lib/components/ui/stack/index.ts';
   import type { Snippet } from 'svelte';
 

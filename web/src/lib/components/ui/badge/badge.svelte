@@ -1,5 +1,5 @@
 <script lang="ts">
-  import { type BadgeColor, type BadgeSize, badgeVariants } from '#lib/components/ui/badge/variants.ts';
+  import { badgeVariants, type BadgeColor, type BadgeSize } from '#lib/components/ui/badge/variants.ts';
   import { cn } from '#lib/utils/cn.ts';
   import type { Snippet } from 'svelte';
   import type { HTMLAttributes } from 'svelte/elements';

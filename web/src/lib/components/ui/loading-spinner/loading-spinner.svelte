@@ -1,5 +1,5 @@
 <script lang="ts">
-  import { type LoadingSpinnerSize, loadingSpinnerVariants } from '#lib/components/ui/loading-spinner/variants.ts';
+  import { loadingSpinnerVariants, type LoadingSpinnerSize } from '#lib/components/ui/loading-spinner/variants.ts';
   import { cn } from '#lib/utils/cn.ts';
   import type { HTMLAttributes } from 'svelte/elements';
 

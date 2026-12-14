@@ -1,5 +1,5 @@
 <script lang="ts">
-  import { type LinkColor, linkVariants } from '#lib/components/ui/link/variants.ts';
+  import { linkVariants, type LinkColor } from '#lib/components/ui/link/variants.ts';
   import { cn } from '#lib/utils/cn.ts';
   import type { Snippet } from 'svelte';
   import type { HTMLAnchorAttributes } from 'svelte/elements';

@@ -1,9 +1,9 @@
-import '../../../../app.css';
 import { Button } from '#lib/components/ui/button/index.ts';
 import { textSnippet } from '#lib/components/ui/test-utils.ts';
 import { mdiPlus } from '@mdi/js';
-import { page } from 'vitest/browser';
 import { render } from 'vitest-browser-svelte';
+import { page } from 'vitest/browser';
+import '../../../../app.css';
 
 describe('Button', () => {
   it('renders its children as a button', async () => {
@@ -36,7 +36,7 @@ describe('Button', () => {
 
   it('renders a leading icon', async () => {
     const { container } = await render(Button, { children: textSnippet('Add'), leadingIcon: mdiPlus });
-    expect(container.querySelector('svg path')?.getAttribute('d')).toBe(mdiPlus);
+    expect(container.querySelector(':scope svg path')?.getAttribute('d')).toBe(mdiPlus);
   });
 
   it('applies full width and extra classes', async () => {

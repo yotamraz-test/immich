@@ -1,6 +1,6 @@
 <script lang="ts">
-  import { type LogoSize, type LogoVariant, logoVariants } from '#lib/components/ui/logo/variants.ts';
   import immichLogo from '#lib/assets/immich-logo.svg';
+  import { logoVariants, type LogoSize, type LogoVariant } from '#lib/components/ui/logo/variants.ts';
   import { cn } from '#lib/utils/cn.ts';
   import type { HTMLAttributes } from 'svelte/elements';
 
@@ -15,7 +15,7 @@
 <span class={cn(logoVariants({ size }), className)} {...rest}>
   <img src={immichLogo} alt="Immich logo" class="h-full w-auto" draggable="false" />
   {#if variant === 'inline'}
-    <span class="text-[0.6em] leading-none font-semibold tracking-tight text-(color:--primary)" aria-hidden="true">
+    <span class="text-[0.6em] leading-none font-semibold tracking-tight text-(--primary)" aria-hidden="true">
       immich
     </span>
   {/if}

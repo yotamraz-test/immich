@@ -8,8 +8,8 @@ import {
   CardTitle,
 } from '#lib/components/ui/card/index.ts';
 import { textSnippet } from '#lib/components/ui/test-utils.ts';
-import { page } from 'vitest/browser';
 import { render } from 'vitest-browser-svelte';
+import { page } from 'vitest/browser';
 
 describe('Card', () => {
   it('renders children', async () => {

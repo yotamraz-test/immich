@@ -1,5 +1,5 @@
 <script lang="ts">
-  import { type StackAlign, type StackJustify, stackVariants } from '#lib/components/ui/stack/variants.ts';
+  import { stackVariants, type StackAlign, type StackJustify } from '#lib/components/ui/stack/variants.ts';
   import { cn } from '#lib/utils/cn.ts';
   import type { Snippet } from 'svelte';
   import type { HTMLAttributes } from 'svelte/elements';

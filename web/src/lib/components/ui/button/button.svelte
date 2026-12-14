@@ -1,5 +1,12 @@
 <script lang="ts">
-  import { type ButtonColor, buttonIconSizes, type ButtonShape, type ButtonSize, type ButtonVariant, buttonVariants } from '#lib/components/ui/button/variants.ts';
+  import {
+    buttonIconSizes,
+    buttonVariants,
+    type ButtonColor,
+    type ButtonShape,
+    type ButtonSize,
+    type ButtonVariant,
+  } from '#lib/components/ui/button/variants.ts';
   import Icon from '#lib/components/ui/icon/icon.svelte';
   import LoadingSpinner from '#lib/components/ui/loading-spinner/loading-spinner.svelte';
   import { cn } from '#lib/utils/cn.ts';

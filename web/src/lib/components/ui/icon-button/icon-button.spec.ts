@@ -1,7 +1,7 @@
 import { IconButton } from '#lib/components/ui/icon-button/index.ts';
 import { mdiClose } from '@mdi/js';
-import { page } from 'vitest/browser';
 import { render } from 'vitest-browser-svelte';
+import { page } from 'vitest/browser';
 
 describe('IconButton', () => {
   it('is named by its aria-label', async () => {
@@ -11,7 +11,7 @@ describe('IconButton', () => {
 
   it('draws the icon path', async () => {
     const { container } = await render(IconButton, { icon: mdiClose, 'aria-label': 'Close' });
-    expect(container.querySelector('svg path')?.getAttribute('d')).toBe(mdiClose);
+    expect(container.querySelector(':scope svg path')?.getAttribute('d')).toBe(mdiClose);
   });
 
   it('calls onclick when clicked', async () => {

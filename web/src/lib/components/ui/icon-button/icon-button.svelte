@@ -10,8 +10,8 @@
   import Icon from '#lib/components/ui/icon/icon.svelte';
   import LoadingSpinner from '#lib/components/ui/loading-spinner/loading-spinner.svelte';
   import { cn } from '#lib/utils/cn.ts';
-  import { tv } from 'tailwind-variants';
   import type { HTMLButtonAttributes } from 'svelte/elements';
+  import { tv } from 'tailwind-variants';
 
   type Props = Omit<HTMLButtonAttributes, 'color'> & {
     icon: string;
@@ -54,7 +54,9 @@
     ...rest
   }: Props = $props();
 
-  const classes = $derived(cn(buttonVariants({ color, variant, size, shape }), squareSizes({ size }), 'p-0', className));
+  const classes = $derived(
+    cn(buttonVariants({ color, variant, size, shape }), squareSizes({ size }), 'p-0', className),
+  );
   const isDisabled = $derived(disabled || loading);
   const isLink = $derived(!!href && !isDisabled);
 </script>

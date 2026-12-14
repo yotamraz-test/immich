@@ -1,6 +1,6 @@
 <script lang="ts">
   import type { TextColor } from '#lib/components/ui/color.ts';
-  import { type TextSize, type TextTag, textVariants, type TextWeight } from '#lib/components/ui/text/variants.ts';
+  import { textVariants, type TextSize, type TextTag, type TextWeight } from '#lib/components/ui/text/variants.ts';
   import { cn } from '#lib/utils/cn.ts';
   import type { Snippet } from 'svelte';
   import type { HTMLAttributes } from 'svelte/elements';

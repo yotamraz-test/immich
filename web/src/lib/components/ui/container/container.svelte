@@ -1,5 +1,5 @@
 <script lang="ts">
-  import { type ContainerSize, containerVariants } from '#lib/components/ui/container/variants.ts';
+  import { containerVariants, type ContainerSize } from '#lib/components/ui/container/variants.ts';
   import { cn } from '#lib/utils/cn.ts';
   import type { Snippet } from 'svelte';
   import type { HTMLAttributes } from 'svelte/elements';

@@ -1,4 +1,4 @@
-import { textColors, type TextColor } from '#lib/components/ui/color.ts';
+import { textColors } from '#lib/components/ui/color.ts';
 import { tv } from 'tailwind-variants';
 
 export type HeadingSize = 'tiny' | 'small' | 'medium' | 'large' | 'giant' | 'title';

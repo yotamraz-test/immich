@@ -1,5 +1,5 @@
 <script lang="ts">
-  import { type CardColor, cardVariants } from '#lib/components/ui/card/variants.ts';
+  import { cardVariants, type CardColor } from '#lib/components/ui/card/variants.ts';
   import { cn } from '#lib/utils/cn.ts';
   import type { Snippet } from 'svelte';
   import type { HTMLAttributes } from 'svelte/elements';

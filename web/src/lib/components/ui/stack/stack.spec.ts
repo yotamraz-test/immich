@@ -1,7 +1,7 @@
-import '../../../../app.css';
 import { HStack, Stack, VStack } from '#lib/components/ui/stack/index.ts';
 import { textSnippet } from '#lib/components/ui/test-utils.ts';
 import { render } from 'vitest-browser-svelte';
+import '../../../../app.css';
 
 describe('Stack', () => {
   it('lays children out in a column', async () => {

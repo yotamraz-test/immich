@@ -1,7 +1,7 @@
 import { Link } from '#lib/components/ui/link/index.ts';
 import { textSnippet } from '#lib/components/ui/test-utils.ts';
-import { page } from 'vitest/browser';
 import { render } from 'vitest-browser-svelte';
+import { page } from 'vitest/browser';
 
 describe('Link', () => {
   it('renders an anchor with the href', async () => {

@@ -1,7 +1,7 @@
 import { Heading } from '#lib/components/ui/heading/index.ts';
 import { textSnippet } from '#lib/components/ui/test-utils.ts';
-import { page } from 'vitest/browser';
 import { render } from 'vitest-browser-svelte';
+import { page } from 'vitest/browser';
 
 describe('Heading', () => {
   it('renders a level two heading by default', async () => {
