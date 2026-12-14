@@ -1,6 +1,7 @@
 <script lang="ts">
   import {
     buttonIconSizes,
+    buttonSquareSizes,
     buttonVariants,
     type ButtonColor,
     type ButtonShape,
@@ -11,7 +12,6 @@
   import LoadingSpinner from '#lib/components/ui/loading-spinner/loading-spinner.svelte';
   import { cn } from '#lib/utils/cn.ts';
   import type { HTMLButtonAttributes } from 'svelte/elements';
-  import { tv } from 'tailwind-variants';
 
   type Props = Omit<HTMLButtonAttributes, 'color'> & {
     icon: string;
@@ -26,18 +26,6 @@
     rel?: string;
     ref?: HTMLElement | null;
   };
-
-  const squareSizes = tv({
-    variants: {
-      size: {
-        tiny: 'size-6',
-        small: 'size-8',
-        medium: 'size-10',
-        large: 'size-12',
-        giant: 'size-14',
-      },
-    },
-  });
 
   let {
     icon,
@@ -55,7 +43,7 @@
   }: Props = $props();
 
   const classes = $derived(
-    cn(buttonVariants({ color, variant, size, shape }), squareSizes({ size }), 'p-0', className),
+    cn(buttonVariants({ color, variant, size, shape }), buttonSquareSizes[size], 'p-0', className),
   );
   const isDisabled = $derived(disabled || loading);
   const isLink = $derived(!!href && !isDisabled);

@@ -1,6 +1,7 @@
 <script lang="ts">
   import {
     buttonIconSizes,
+    buttonSpinnerSizes,
     buttonVariants,
     type ButtonColor,
     type ButtonShape,
@@ -51,14 +52,6 @@
   const classes = $derived(cn(buttonVariants({ color, variant, size, shape, fullWidth }), className));
   const isDisabled = $derived(disabled || loading);
   const isLink = $derived(!!href && !isDisabled);
-
-  const spinnerSizes: Record<ButtonSize, ButtonSize> = {
-    tiny: 'tiny',
-    small: 'tiny',
-    medium: 'small',
-    large: 'medium',
-    giant: 'large',
-  };
 </script>
 
 <svelte:element
@@ -71,7 +64,7 @@
   {...rest}
 >
   {#if loading}
-    <LoadingSpinner size={spinnerSizes[size]} />
+    <LoadingSpinner size={buttonSpinnerSizes[size]} />
   {:else if leadingIcon}
     <Icon icon={leadingIcon} size={iconSize} />
   {/if}

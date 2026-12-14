@@ -46,3 +46,19 @@ export const buttonIconSizes: Record<ButtonSize, string> = {
   large: '24',
   giant: '28',
 };
+
+export const buttonSquareSizes: Record<ButtonSize, string> = {
+  tiny: 'size-6',
+  small: 'size-8',
+  medium: 'size-10',
+  large: 'size-12',
+  giant: 'size-14',
+};
+
+export const buttonSpinnerSizes: Record<ButtonSize, ButtonSize> = {
+  tiny: 'tiny',
+  small: 'tiny',
+  medium: 'small',
+  large: 'medium',
+  giant: 'large',
+};
