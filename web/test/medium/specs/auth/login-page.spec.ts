@@ -170,8 +170,10 @@ test.describe('login page', () => {
       await page.goto(Route.login());
       await expect(page.getByRole('heading', { level: 1, name: 'login' })).toBeVisible();
 
-      await expect(page.locator('html')).toHaveClass(new RegExp(`\\b${theme}\\b`));
-      await expect(page.locator('html')).not.toHaveClass(new RegExp(`\\b${theme === 'dark' ? 'light' : 'dark'}\\b`));
+      await expect(page.locator('html')).toHaveClass(new RegExp(String.raw`\b${theme}\b`));
+      await expect(page.locator('html')).not.toHaveClass(
+        new RegExp(String.raw`\b${theme === 'dark' ? 'light' : 'dark'}\b`),
+      );
       const bg = await page.evaluate(() => getComputedStyle(document.body).backgroundColor);
       if (theme === 'dark') {
         expect(bg).toBe('oklch(0 0 0)');
