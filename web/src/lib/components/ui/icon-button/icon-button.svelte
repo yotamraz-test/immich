@@ -1,15 +1,12 @@
 <script lang="ts">
+  import Button from '#lib/components/ui/button/button.svelte';
   import {
-    buttonIconSizes,
     buttonSquareSizes,
-    buttonVariants,
     type ButtonColor,
     type ButtonShape,
     type ButtonSize,
     type ButtonVariant,
   } from '#lib/components/ui/button/variants.ts';
-  import Icon from '#lib/components/ui/icon/icon.svelte';
-  import LoadingSpinner from '#lib/components/ui/loading-spinner/loading-spinner.svelte';
   import { cn } from '#lib/utils/cn.ts';
   import type { HTMLButtonAttributes } from 'svelte/elements';
 
@@ -34,33 +31,20 @@
     size = 'medium',
     shape = 'round',
     loading = false,
-    href,
-    type = 'button',
-    disabled = false,
     ref = $bindable(null),
     class: className,
     ...rest
   }: Props = $props();
-
-  const classes = $derived(
-    cn(buttonVariants({ color, variant, size, shape }), buttonSquareSizes[size], 'p-0', className),
-  );
-  const isDisabled = $derived(disabled || loading);
-  const isLink = $derived(!!href && !isDisabled);
 </script>
 
-<svelte:element
-  this={isLink ? 'a' : 'button'}
-  bind:this={ref}
-  href={isLink ? href : undefined}
-  type={isLink ? undefined : type}
-  disabled={isLink ? undefined : isDisabled}
-  class={classes}
+<Button
+  bind:ref
+  {color}
+  {variant}
+  {size}
+  {shape}
+  {loading}
+  leadingIcon={icon}
+  class={cn(buttonSquareSizes[size], 'p-0', className)}
   {...rest}
->
-  {#if loading}
-    <LoadingSpinner size="tiny" />
-  {:else}
-    <Icon {icon} size={buttonIconSizes[size]} />
-  {/if}
-</svelte:element>
+/>
