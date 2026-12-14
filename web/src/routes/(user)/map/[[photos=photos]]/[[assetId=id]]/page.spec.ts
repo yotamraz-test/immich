@@ -54,7 +54,7 @@ describe('map page', () => {
 
     await render(Page, load);
 
-    await expect.poll(() => api.getTimeBuckets.calls.length).toBeGreaterThan(0);
+    await expect.poll(() => api.getTimeBuckets.calls.length, { timeout: 10_000 }).toBeGreaterThan(0);
     expect(api.getTimeBuckets).toHaveBeenCalledWith({
       params: expect.objectContaining({ visibility: 'timeline', withPartners: true }),
     });

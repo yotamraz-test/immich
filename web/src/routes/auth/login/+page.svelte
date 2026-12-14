@@ -1,5 +1,7 @@
 <script lang="ts">
   import AuthPageLayout from '#lib/components/layouts/AuthPageLayout.svelte';
+  import { Button } from '#lib/components/ui/button/index.ts';
+  import { Stack } from '#lib/components/ui/stack/index.ts';
   import { eventManager } from '#lib/managers/event-manager.svelte.ts';
   import { loginMutation } from '#lib/queries/auth.query.ts';
   import { MutationCancelledError, createMutation, createPreloadedQuery } from '#lib/queries/client.ts';
@@ -11,7 +13,7 @@
   import { oauth } from '#lib/utils.ts';
   import { getServerErrorMessage, handleError } from '#lib/utils/handle-error.ts';
   import type { LoginResponseDto } from '@immich/sdk';
-  import { Alert, Button, Field, Input, PasswordInput, Stack } from '@immich/ui';
+  import { Alert, Field, Input, PasswordInput } from '@immich/ui';
   import { mdiShieldKeyOutline } from '@mdi/js';
   import { browserSupportsWebAuthn } from '@simplewebauthn/browser';
   import { onMount } from 'svelte';

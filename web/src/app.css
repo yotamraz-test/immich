@@ -16,6 +16,23 @@
   --color-immich-dark-bg: rgb(var(--immich-dark-bg));
   --color-immich-dark-fg: rgb(var(--immich-dark-fg));
   --color-immich-dark-gray: rgb(var(--immich-dark-gray));
+
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
 }
 
 @theme {
@@ -97,6 +114,61 @@
     --immich-dark-bg: 10 10 10;
     --immich-dark-fg: 229 231 235;
     --immich-dark-gray: 33 33 33;
+
+    --radius: 0.5rem;
+    --background: rgb(var(--immich-bg));
+    --foreground: rgb(var(--immich-fg));
+    --card: rgb(var(--immich-bg));
+    --card-foreground: rgb(var(--immich-fg));
+    --popover: rgb(var(--immich-bg));
+    --popover-foreground: rgb(var(--immich-fg));
+    --primary: rgb(var(--immich-primary));
+    --primary-foreground: rgb(var(--immich-bg));
+    --secondary: color-mix(in oklab, rgb(var(--immich-primary)) 12%, rgb(var(--immich-bg)));
+    --secondary-foreground: rgb(var(--immich-primary));
+    --muted: color-mix(in oklab, rgb(var(--immich-fg)) 6%, rgb(var(--immich-bg)));
+    --muted-foreground: color-mix(in oklab, rgb(var(--immich-fg)) 60%, rgb(var(--immich-bg)));
+    --accent: color-mix(in oklab, rgb(var(--immich-primary)) 10%, rgb(var(--immich-bg)));
+    --accent-foreground: rgb(var(--immich-fg));
+    --destructive: rgb(220 38 38);
+    --destructive-foreground: rgb(var(--immich-bg));
+    --success: rgb(22 163 74);
+    --success-foreground: rgb(var(--immich-bg));
+    --warning: rgb(217 119 6);
+    --warning-foreground: rgb(var(--immich-bg));
+    --info: rgb(2 132 199);
+    --info-foreground: rgb(var(--immich-bg));
+    --border: color-mix(in oklab, rgb(var(--immich-fg)) 12%, rgb(var(--immich-bg)));
+    --input: color-mix(in oklab, rgb(var(--immich-fg)) 16%, rgb(var(--immich-bg)));
+    --ring: rgb(var(--immich-primary));
+  }
+
+  .dark:not(.light) {
+    --background: rgb(var(--immich-dark-bg));
+    --foreground: rgb(var(--immich-dark-fg));
+    --card: rgb(var(--immich-dark-bg));
+    --card-foreground: rgb(var(--immich-dark-fg));
+    --popover: rgb(var(--immich-dark-gray));
+    --popover-foreground: rgb(var(--immich-dark-fg));
+    --primary: rgb(var(--immich-dark-primary));
+    --primary-foreground: rgb(var(--immich-dark-bg));
+    --secondary: color-mix(in oklab, rgb(var(--immich-dark-primary)) 16%, rgb(var(--immich-dark-bg)));
+    --secondary-foreground: rgb(var(--immich-dark-primary));
+    --muted: rgb(var(--immich-dark-gray));
+    --muted-foreground: color-mix(in oklab, rgb(var(--immich-dark-fg)) 60%, rgb(var(--immich-dark-bg)));
+    --accent: color-mix(in oklab, rgb(var(--immich-dark-primary)) 14%, rgb(var(--immich-dark-bg)));
+    --accent-foreground: rgb(var(--immich-dark-fg));
+    --destructive: rgb(248 113 113);
+    --destructive-foreground: rgb(var(--immich-dark-bg));
+    --success: rgb(74 222 128);
+    --success-foreground: rgb(var(--immich-dark-bg));
+    --warning: rgb(251 191 36);
+    --warning-foreground: rgb(var(--immich-dark-bg));
+    --info: rgb(56 189 248);
+    --info-foreground: rgb(var(--immich-dark-bg));
+    --border: color-mix(in oklab, rgb(var(--immich-dark-fg)) 16%, rgb(var(--immich-dark-bg)));
+    --input: color-mix(in oklab, rgb(var(--immich-dark-fg)) 20%, rgb(var(--immich-dark-bg)));
+    --ring: rgb(var(--immich-dark-primary));
   }
 
   button:not(:disabled),

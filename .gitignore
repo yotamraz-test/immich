@@ -29,3 +29,10 @@ vite.config.js.timestamp-*
 *.tsbuildinfo
 *.tsbuildInfo
 misc/release/notes.md
+
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+*.pyo
